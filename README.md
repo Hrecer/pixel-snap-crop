@@ -71,3 +71,23 @@ npx tauri build   # 绿色单文件
 - `src/snap.test.ts`：抗锯齿跳过、锁存迟滞、渐变带外推、内容边界识别
 - `src/snap.grid.test.ts`：贯穿线吸附与误吸附防护
 - `src/gridDetect.test.ts`：非均匀行高拼图的缝检测与四边吸附
+
+## 许可证
+
+本项目基于 [Apache License 2.0](LICENSE) 发布。
+
+```
+Copyright 2026 Hrecer
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+```
